@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="container" id="formPage">
+
+<header>
+<h1>CampusConnect</h1>
+<p>Student Registration Portal</p>
+</header>
+
+<h2>Student Registration Form</h2>
+<p class="info">Fill in the details to complete your registration.</p>
+
+<form id="regForm">
+
+<fieldset>
+<legend>01 - Personal Information</legend>
+
+<label>Full Name *</label>
+<input type="text" name="Full Name" required>
+
+<label>Date of Birth *</label>
+<input type="date" name="Date of Birth" required>
+
+<label>Gender *</label>
+
+<div class="radio">
+<label><input type="radio" name="Gender" value="Male" required> Male</label>
+<label><input type="radio" name="Gender" value="Female"> Female</label>
+<label><input type="radio" name="Gender" value="Other"> Other</label>
+</div>
+
+</fieldset>
+
+<fieldset>
+<legend>02 - Contact & Address Information</legend>
+
+<label>Email Address *</label>
+<input type="email" name="Email Address" required>
+
+<label>Mobile Number *</label>
+<input type="text" name="Mobile Number" id="mobile" required>
+
+<label>House / Flat Number *</label>
+<input type="text" name="House / Flat Number" required>
+
+<label>Landmark</label>
+<input type="text" name="Landmark">
+
+<label>Street / Area *</label>
+<textarea name="Street / Area" required></textarea>
+
+<label>City *</label>
+<input type="text" name="City" required>
+
+<label>State *</label>
+<select name="State" required>
+<option value="">Select State</option>
+<option>Karnataka</option>
+<option>Kerala</option>
+<option>Tamil Nadu</option>
+<option>Maharashtra</option>
+<option>Goa</option>
+<option>Andhra Pradesh</option>
+<option>Telangana</option>
+</select>
+
+<label>PIN Code *</label>
+<input type="text" name="PIN Code" id="pin" required>
+
+</fieldset>
+
+<fieldset>
+<legend>03 - Academic Information</legend>
+
+<label>College Name *</label>
+<input type="text" name="College Name" required>
+
+<label>Course *</label>
+<select name="Course" required>
+<option value="">Select Course</option>
+<option>B.Tech / B.E.</option>
+<option>BCA</option>
+<option>B.Sc.</option>
+<option>B.Com.</option>
+<option>MCA</option>
+<option>M.Tech</option>
+</select>
+
+<label>Year of Study *</label>
+<select name="Year of Study" required>
+<option value="">Select Year</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+
+</fieldset>
+
+<div class="buttons">
+<button type="submit">Submit Registration →</button>
+<button type="reset" class="reset">Reset</button>
+</div>
+
+</form>
+</div>
+
+<div class="container" id="result">
+
+<header>
+<h1>CampusConnect</h1>
+<p>Student Registration Portal</p>
+</header>
+
+<div class="success">
+<h2>✓ Registration Successful!</h2>
+<p>Your student registration details have been submitted successfully.</p>
+</div>
+
+<h2>Registration Details</h2>
+
+<div class="details" id="output"></div>
+
+<div class="buttons">
+<button onclick="window.print()">Print Receipt</button>
+<button onclick="location.reload()">New Registration</button>
+</div>
+
+</div>
+
+</body>
+</html>
